@@ -1,0 +1,18 @@
+---
+title: "Lecture 3: Data Science in the Workplace"
+subtitle: "DS 115: Exploring Data Science · Lecture 3 of 6"
+---
+
+## About this lecture
+
+What employers mean by "data science," examined through real job postings, and how to learn from people doing the work.
+
+**[Open the lecture slides →](slides/day3.html)**
+
+## In the course
+
+**DS 115: Exploring Data Science** is a six-lecture course. This is Lecture 3 of 6.
+
+- [DS 115 course home](https://DS-115.github.io/ds115/)
+- Previous: [Lecture 2 — From Observations to Answers](https://DS-115.github.io/ds115-lecture-2/)
+- Next: [Lecture 4 — Academic Pathways](https://DS-115.github.io/ds115-lecture-4/)
