@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-html/tabby.min.js"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
+
+  <title>DS 115: Exploring Data Science – day3</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="../site_libs/revealjs/dist/theme/quarto-f041aafe46ab78cba85959d3849fe318.css">
+  <link href="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-chalkboard/font-awesome/css/all.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/reveal-chalkboard/style.css" rel="stylesheet">
+  <link href="../site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+
+<section id="day-3-data-science-in-the-workplace" class="slide level2 title-slide center">
+<h2>Day 3: Data Science in the Workplace</h2>
+<h3 id="what-do-employers-mean-by-data-science-and-how-can-i-learn-from-people-doing-it">What do employers mean by “data science,” and how can I learn from people doing it?</h3>
+<p>DS 115: Exploring Data Science</p>
+</section>
+<section id="todays-investigation" class="slide level2 section-card">
+<h2>Today’s investigation</h2>
+<div class="big-idea">
+<p>Data science is broad. Today we test that claim using real job postings.</p>
+</div>
+</section>
+<section id="what-we-will-do-today" class="slide level2">
+<h2>What we will do today</h2>
+<div class="three-up">
+<div class="ds-card">
+<p><strong>1. Read job postings</strong></p>
+<p>Look past the title and examine the actual work.</p>
+</div>
+<div class="ds-card">
+<p><strong>2. Compare roles</strong></p>
+<p>Notice where titles help and where they mislead.</p>
+</div>
+<div class="ds-card">
+<p><strong>3. Learn from people</strong></p>
+<p>Use informational interviews as career research.</p>
+</div>
+</div>
+<div class="key-idea fragment">
+<p>A job title is a clue. The responsibilities are stronger evidence.</p>
+</div>
+</section>
+<section id="common-titles-rough-tendencies" class="slide level2">
+<h2>Common titles, rough tendencies</h2>
+<div class="role-grid">
+<div class="role-card">
+<p><strong>Data Analyst</strong></p>
+<p>Understand data, build reports, answer business questions, communicate findings.</p>
+</div>
+<div class="role-card">
+<p><strong>Data Scientist</strong></p>
+<p>Modeling, statistics, prediction, experimentation, and decision support.</p>
+</div>
+<div class="role-card">
+<p><strong>Data Engineer</strong></p>
+<p>Build reliable pipelines, warehouses, infrastructure, and trusted data systems.</p>
+</div>
+<div class="role-card">
+<p><strong>Analytics Engineer</strong></p>
+<p>Transform raw data into governed, reusable, analysis-ready data models.</p>
+</div>
+<div class="role-card">
+<p><strong>ML Engineer</strong></p>
+<p>Build machine-learning systems and put models into products.</p>
+</div>
+<div class="role-card">
+<p><strong>MLOps Engineer</strong></p>
+<p>Deploy, monitor, retrain, govern, and maintain machine-learning systems.</p>
+</div>
+<div class="role-card">
+<p><strong>Statistician / Biostatistician</strong></p>
+<p>Study design, inference, uncertainty, and statistical methodology.</p>
+</div>
+<div class="role-card">
+<p><strong>AI/ML Engineer</strong></p>
+<p>Build AI and ML applications, often using LLMs, cloud tools, and production systems.</p>
+</div>
+</div>
+</section>
+<section id="a-warning-before-we-start" class="slide level2 question-slide">
+<h2>A warning before we start</h2>
+<div class="statement">
+<p>These are tendencies, not definitions.</p>
+</div>
+<div class="prompt fragment">
+<p>Which two titles do you think will be hardest to distinguish from a job posting alone?</p>
+</div>
+</section>
+<section id="how-to-read-each-posting" class="slide level2">
+<h2>How to read each posting</h2>
+<div class="reading-frame">
+<div class="reading-step">
+<p><strong>1. Work</strong></p>
+<p>What would this person spend time doing?</p>
+</div>
+<div class="reading-step">
+<p><strong>2. Skills</strong></p>
+<p>What tools, methods, and habits show up?</p>
+</div>
+<div class="reading-step">
+<p><strong>3. Center of gravity</strong></p>
+<p>Is this mostly analysis, modeling, infrastructure, deployment, research, consulting, or communication?</p>
+</div>
+<div class="reading-step">
+<p><strong>4. Guess</strong></p>
+<p>What title would you give this role if the employer hid it?</p>
+</div>
+</div>
+</section>
+<section id="same-title-different-jobs" class="slide level2 section-card">
+<h2>Same title, different jobs</h2>
+<div class="big-idea">
+<p>Employers can use the same title for jobs with very different centers of gravity.</p>
+</div>
+</section>
+<section id="america-first-credit-union" class="slide level2 job-post-slide nostretch">
+<h2>America First Credit Union</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>Read the posting. What kind of work seems most central?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>Data Scientist</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>What You Would Do</strong></p>
+<p>This position supports operational areas of the organization by using internal and external data to generate business insights, better understand member needs, and improve tactical and strategic decision-making.</p>
+<p>You would:</p>
+<ul>
+<li>Collaborate with business teams to extract analytical, behavioral, and predictive insights from data.</li>
+<li>Apply statistical, programming, and analytical methods to business questions.</li>
+<li>Design, develop, and maintain analytical and machine-learning models that will be put into operation.</li>
+<li>Work across the full analytical lifecycle, including piloting models, A/B testing, data design, model deployment, and monitoring.</li>
+<li>Explore internal and external data sources to identify useful patterns that were previously unknown to the business.</li>
+<li>Develop models for problems such as customer churn, future value, and recommendation systems.</li>
+<li>Build reporting tools around analytical models to measure their outcomes and business impact.</li>
+<li>Run simulations, analyze trends, identify potential concerns, and perform statistical and financial analyses.</li>
+<li>Explain analytical models and results to business users through presentations and training.</li>
+</ul>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Python and R</li>
+<li>SQL</li>
+<li>Linux</li>
+<li>Relational databases, dimensional modeling, and data warehouses</li>
+<li>Machine-learning methods such as linear regression, random forests, and support vector machines</li>
+<li>Data mining and statistical analysis</li>
+<li>Dashboard design and reporting</li>
+<li>Model deployment and operationalization</li>
+</ul>
+<p><strong>Other Important Skills</strong></p>
+<ul>
+<li>Strong presentation and communication skills</li>
+<li>Ability to explain technical models to nontechnical users</li>
+<li>Ability to understand business needs and translate them into analytical solutions</li>
+<li>Financial-services knowledge is helpful</li>
+</ul>
+<p><strong>Education &amp; Experience</strong></p>
+<ul>
+<li>3+ years developing and implementing analytical solutions</li>
+<li>Master’s degree in a related field, or bachelor’s degree with equivalent experience</li>
+</ul>
+</div>
+</section>
+<section id="waystar" class="slide level2 job-post-slide nostretch">
+<h2>Waystar</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>Same title or different title? What clues shape your guess?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>Data Scientist</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>What You Would Do</strong></p>
+<p>This role focuses on solving technical and data-driven problems in healthcare using computer science, mathematics, predictive modeling, statistics, and machine learning.</p>
+<p>You would:</p>
+<ul>
+<li>Work with Product Management, Application Engineering, R&amp;D, Account Management, and operational teams.</li>
+<li>Design and experiment with machine-learning and analytical systems for healthcare applications.</li>
+<li>Use large and diverse datasets to generate actionable insights and improve products and client services.</li>
+<li>Translate real-world healthcare problems into mathematical and computational frameworks.</li>
+<li>Explore data and develop hypotheses based on business and product goals.</li>
+<li>Develop, test, and validate predictive models and machine-learning algorithms.</li>
+<li>Scale analytical approaches to large datasets.</li>
+<li>Evaluate model performance using holdout sets, cross-validation, and related methods.</li>
+<li>Work with engineering teams to gather and process data and incorporate analytical features into products.</li>
+<li>Communicate findings to product, service, and business managers.</li>
+<li>Produce quantitative evidence to guide feature planning.</li>
+</ul>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Python and/or R</li>
+<li>SQL and relational databases</li>
+<li>At least one general-purpose programming language such as C# or Java</li>
+<li>Classification, regression, clustering, dimension reduction, and multivariate methods</li>
+<li>Machine-learning model evaluation</li>
+<li>Working with large datasets</li>
+<li>Understanding how algorithms scale computationally</li>
+</ul>
+<p><strong>Other Important Skills</strong></p>
+<ul>
+<li>Strong analytical and problem-solving ability</li>
+<li>Strong written and verbal communication</li>
+<li>Presentation skills</li>
+<li>Comfort working in ambiguous, rapidly changing areas</li>
+<li>Healthcare or medical-informatics knowledge is helpful</li>
+</ul>
+<p><strong>Education</strong></p>
+<ul>
+<li>Master’s degree or higher in computer science, statistics, mathematics, or a related field preferred</li>
+</ul>
+</div>
+</section>
+<section id="scribd" class="slide level2 job-post-slide nostretch">
+<h2>Scribd</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>Same title or different title? What seems different from the previous two?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>Data Scientist II</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>About the Team</strong></p>
+<p>This role is part of an applied research team that uses machine learning, natural language processing, and generative AI to build products used at large scale.</p>
+<p>The team’s work includes:</p>
+<ul>
+<li>Content enrichment</li>
+<li>Recommendation systems</li>
+<li>Search</li>
+<li>Translation</li>
+<li>Representation learning</li>
+<li>Text, image, and audio applications</li>
+</ul>
+<p>The systems operate across hundreds of millions of documents, millions of users, and billions of user interactions.</p>
+<p><strong>What You Would Do</strong></p>
+<p>You would help design, build, and deploy machine-learning and AI systems.</p>
+<p>You would:</p>
+<ul>
+<li>Develop content-classification solutions using methods ranging from traditional natural-language processing to large language models and generative AI.</li>
+<li>Investigate approaches to challenging problems at large scale.</li>
+<li>Build and deploy machine-learning models into production systems.</li>
+<li>Work with machine-learning engineers, data specialists, and product teams.</li>
+<li>Choose approaches ranging from classical machine-learning models to neural networks and third-party language-model APIs.</li>
+<li>Process very large datasets using Python, SQL, Spark, and related tools.</li>
+<li>Build machine-learning pipelines and work with distributed data-processing systems.</li>
+<li>Communicate project approaches and results to stakeholders.</li>
+<li>Write clear technical documentation.</li>
+</ul>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Python</li>
+<li>SQL or PySpark</li>
+<li>Scikit-learn and NumPy</li>
+<li>PyTorch and neural networks</li>
+<li>Apache Spark, Databricks, or similar tools</li>
+<li>Machine-learning pipelines</li>
+<li>Production deployment of machine-learning models</li>
+<li>Natural-language processing, search, information retrieval, deep learning, and generative models</li>
+</ul>
+<p><strong>Education &amp; Experience</strong></p>
+<ul>
+<li>3+ years developing machine-learning models, working with large-scale systems, and deploying models to production</li>
+<li>Bachelor’s or master’s degree in a quantitatively focused discipline</li>
+</ul>
+</div>
+</section>
+<section id="same-title.-different-centers." class="slide level2 takeaway-slide">
+<h2>Same title. Different centers.</h2>
+<div class="big-idea">
+<p>All three were <strong>Data Scientist</strong> roles.</p>
+</div>
+<div class="statement fragment">
+<p>The title gave us a clue, but the responsibilities told us much more.</p>
+</div>
+</section>
+<section id="three-jobs-one-title" class="slide level2">
+<h2>Three jobs, one title</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Posting</th>
+<th>Center of gravity</th>
+<th>What stands out?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>America First</td>
+<td>Business value + modeling</td>
+<td>Models, reporting, member needs, communication</td>
+</tr>
+<tr class="even">
+<td>Waystar</td>
+<td>Healthcare + predictive modeling</td>
+<td>Healthcare problems, experiments, algorithms, product teams</td>
+</tr>
+<tr class="odd">
+<td>Scribd</td>
+<td>AI/ML + applied research</td>
+<td>NLP, LLMs, large-scale systems, production ML</td>
+</tr>
+</tbody>
+</table>
+<div class="prompt fragment">
+<p>What actually makes all three of these data science jobs?</p>
+</div>
+</section>
+<section id="what-they-still-have-in-common" class="slide level2">
+<h2>What they still have in common</h2>
+<div class="four-up">
+<div class="mini-card">
+<p><strong>Data</strong></p>
+<p>They all turn messy information into usable evidence.</p>
+</div>
+<div class="mini-card">
+<p><strong>Computation</strong></p>
+<p>They all require programming and technical fluency.</p>
+</div>
+<div class="mini-card">
+<p><strong>Quantitative reasoning</strong></p>
+<p>They all use models, statistics, or evaluation.</p>
+</div>
+<div class="mini-card">
+<p><strong>Communication</strong></p>
+<p>They all need results to affect decisions or products.</p>
+</div>
+</div>
+<div class="key-idea fragment">
+<p>Same title does not mean same day-to-day work.</p>
+</div>
+</section>
+<section id="guess-the-job" class="slide level2 section-card">
+<h2>Guess the job</h2>
+<div class="big-idea">
+<p>Now hide the title. Read the work. What would you call this job?</p>
+</div>
+</section>
+<section id="stio" class="slide level2 job-post-slide nostretch">
+<h2>Stio</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>What title would you give this position?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>Data Analyst</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>What You Would Do</strong></p>
+<p>This role works across data infrastructure, analysis, business intelligence, and direct partnership with teams such as Finance, Merchandising, Marketing, Operations, Inventory Planning, and B2B.</p>
+<p>You would:</p>
+<ul>
+<li>Work directly with business teams to turn ambiguous questions into analyses, dashboards, and data products.</li>
+<li>Own projects from defining the problem through building, validating, and communicating results.</li>
+<li>Build and maintain data models that transform raw source-system data into trustworthy datasets.</li>
+<li>Develop dashboards and reports used for day-to-day decision-making.</li>
+<li>Define business metrics and help resolve disagreements about what particular measures mean.</li>
+<li>Investigate messy or ambiguous data problems by talking with system owners, examining edge cases, and reconciling conflicting definitions.</li>
+<li>Help build and maintain the organization’s data infrastructure.</li>
+<li>Review AI-generated SQL, Python, and modeling code and identify outputs that are technically valid but conceptually wrong.</li>
+<li>Create useful documentation and improve data governance.</li>
+<li>Favor useful, actionable analysis over unnecessary technical complexity.</li>
+</ul>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Advanced SQL</li>
+<li>dbt</li>
+<li>Cloud data warehouses such as Snowflake, BigQuery, Databricks, Redshift, or Microsoft Fabric</li>
+<li>Git and GitHub</li>
+<li>BI tools such as Power BI, Tableau, or Looker</li>
+<li>Data modeling, testing, and documentation</li>
+<li>Python and/or R are helpful</li>
+<li>Familiarity with AI-assisted coding tools is valuable</li>
+</ul>
+<p><strong>Other Important Skills</strong></p>
+<ul>
+<li>Ability to translate ambiguous business questions into concrete analytical problems</li>
+<li>Strong judgment about whether data and metrics represent what they claim to represent</li>
+<li>Ability to communicate findings verbally, visually, and in writing</li>
+<li>Ability to build trusting relationships with nontechnical stakeholders</li>
+<li>Comfort working on a small team and owning work end-to-end</li>
+</ul>
+<p><strong>Experience</strong></p>
+<ul>
+<li>3+ years of professional experience in analytics or a related role</li>
+<li>Retail, apparel, e-commerce, or similar industry experience is helpful</li>
+</ul>
+</div>
+</section>
+<section id="uccu" class="slide level2 job-post-slide nostretch">
+<h2>UCCU</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>What title would you give this position?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>Data Engineer</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>What You Would Do</strong></p>
+<p>This role owns the design, development, and optimization of the data infrastructure that supports analytics, reporting, and machine-learning work across the credit union.</p>
+<p>You would:</p>
+<ul>
+<li>Build and maintain ETL/ELT pipelines that combine data from banking systems, lending platforms, digital channels, and outside vendors.</li>
+<li>Design and manage data warehouses and data lakes.</li>
+<li>Design schemas and optimize data storage and query performance.</li>
+<li>Create automated data-quality checks, validation rules, and alerts for pipeline problems.</li>
+<li>Develop scalable data models that support analytics and reporting.</li>
+<li>Work with analysts, compliance teams, and business stakeholders to define data requirements and deliver trusted datasets.</li>
+<li>Orchestrate and schedule recurring data workflows.</li>
+<li>Build and maintain cloud-based data infrastructure.</li>
+<li>Implement data-security controls, encryption, access management, and audit logging.</li>
+<li>Ensure data systems satisfy financial-industry privacy and regulatory requirements.</li>
+<li>Introduce software-engineering practices such as version control, automated testing, documentation, and CI/CD into data workflows.</li>
+<li>Support data migrations during system upgrades, platform changes, or organizational transitions.</li>
+<li>Provide technical guidance and code reviews to less experienced team members.</li>
+</ul>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Advanced SQL</li>
+<li>Python</li>
+<li>ETL/ELT development</li>
+<li>dbt, Matillion, or similar tools</li>
+<li>Snowflake</li>
+<li>AWS, Azure, GCP, or similar cloud platforms</li>
+<li>Relational and columnar databases</li>
+<li>Data warehouses and data lakes</li>
+<li>Dimensional data modeling and schema design</li>
+<li>Data-quality monitoring and observability</li>
+<li>Version control and CI/CD</li>
+<li>Data lineage and documentation</li>
+<li>Security, access controls, and audit logging</li>
+</ul>
+<p><strong>Other Important Skills</strong></p>
+<ul>
+<li>Ability to design reliable and scalable systems</li>
+<li>Strong attention to data quality and trustworthiness</li>
+<li>Ability to work with technical and nontechnical stakeholders</li>
+<li>Understanding of privacy, security, and regulatory requirements</li>
+<li>Ability to translate business needs into technical data infrastructure</li>
+</ul>
+<p><strong>Education &amp; Experience</strong></p>
+<ul>
+<li>Bachelor’s degree in a related technical field, or equivalent professional experience</li>
+<li>3 to 5 years of experience building data infrastructure or working in a closely related area</li>
+<li>Experience in banking, credit unions, fintech, or another regulated industry is helpful</li>
+</ul>
+</div>
+</section>
+<section id="workday" class="slide level2 job-post-slide nostretch">
+<h2>Workday</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>What title would you give this position?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>Analytics Engineer</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>What You Would Do</strong></p>
+<p>This role builds and owns the data foundation used by teams responsible for partner sales, services, and innovation. The goal is to turn data from many systems into a consistent, trustworthy model that can support analytics and decision-making across the organization.</p>
+<p>You would:</p>
+<ul>
+<li>Design and maintain dimensional data models in Snowflake.</li>
+<li>Combine information from CRM systems, partner platforms, marketplaces, certification systems, services platforms, and internal systems.</li>
+<li>Build and optimize ELT pipelines.</li>
+<li>Create a shared data model that allows different business teams to answer questions using consistent definitions.</li>
+<li>Build and govern semantic models and datasets used for reporting and analysis.</li>
+<li>Define metrics and ensure that important business measures are calculated consistently.</li>
+<li>Translate business rules into version-controlled and testable transformation code.</li>
+<li>Establish standards for naming, documentation, data lineage, ownership, access, and quality.</li>
+<li>Build data-quality monitoring and alerting.</li>
+<li>Develop reconciliation and validation tools for operating reviews, audits, and reporting.</li>
+<li>Improve warehouse performance through query tuning, clustering, incremental models, and workload management.</li>
+<li>Turn ambiguous requests into durable data models rather than one-time manual analyses.</li>
+<li>Mentor other team members in SQL, modeling, and code-review practices.</li>
+</ul>
+<p>The majority of the work is spent in SQL, the data warehouse, and the semantic layer rather than building presentations or conducting one-off analyses.</p>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Advanced SQL</li>
+<li>Snowflake</li>
+<li>Dimensional data modeling</li>
+<li>Star and snowflake schemas</li>
+<li>Fact and dimension design</li>
+<li>Slowly changing dimensions</li>
+<li>ELT development</li>
+<li>dbt or similar transformation frameworks</li>
+<li>Semantic data models</li>
+<li>BI tools such as Sigma</li>
+<li>Python for pipelines, APIs, automation, and validation</li>
+<li>Data governance, lineage, and quality monitoring</li>
+<li>Query optimization and warehouse performance</li>
+<li>Version-controlled transformation code</li>
+</ul>
+<p><strong>Other Important Skills</strong></p>
+<ul>
+<li>Ability to translate ambiguous business requirements into reusable data structures</li>
+<li>Strong judgment about how metrics and business concepts should be defined</li>
+<li>Ability to serve multiple stakeholder groups that may use the same terms differently</li>
+<li>Strong written communication and documentation</li>
+</ul>
+<p><strong>Education &amp; Experience</strong></p>
+<ul>
+<li>5+ years of experience in analytics, revenue operations, data infrastructure, or related work</li>
+<li>5+ years of advanced SQL experience</li>
+<li>3+ years building data models in a cloud data warehouse</li>
+<li>Bachelor’s degree in a quantitative, technical, or business field, or equivalent practical experience</li>
+</ul>
+</div>
+</section>
+<section id="intermountain-health" class="slide level2 job-post-slide nostretch">
+<h2>Intermountain Health</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>What title would you give this position?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>MLOps Engineer</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>What You Would Do</strong></p>
+<p>This role focuses on taking machine-learning and artificial-intelligence models and making them reliable, scalable, and usable in real healthcare operations.</p>
+<p>You would:</p>
+<ul>
+<li>Work closely with quantitative specialists, data engineers, software engineers, and application developers.</li>
+<li>Build systems and platforms that allow machine-learning models to move from development into production.</li>
+<li>Develop frameworks for model governance, testing, automation, and continuous integration and delivery.</li>
+<li>Build and maintain tools such as model registries, feature stores, and model-monitoring systems.</li>
+<li>Automate model retraining, maintenance, deployment, and monitoring.</li>
+<li>Optimize models and systems for reliability, scalability, and performance.</li>
+<li>Develop machine-learning systems and pipelines that integrate predictive applications into healthcare operations.</li>
+<li>Help ensure deployed models follow Responsible AI practices.</li>
+<li>Lead complex projects from initial idea through integration into operational workflows.</li>
+<li>Partner with technical and business stakeholders to determine how machine-learning systems should be designed and implemented.</li>
+</ul>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Python, R, Java, Scala, or similar programming languages</li>
+<li>Linux and Bash scripting</li>
+<li>CI/CD and DevOps practices</li>
+<li>Docker</li>
+<li>Kubernetes</li>
+<li>Git</li>
+<li>APIs, functions, libraries, and software packages</li>
+<li>Model registries, feature stores, and model monitoring</li>
+<li>SQL and manipulation of large or complex datasets</li>
+<li>Spark, Hadoop, Hive, NoSQL systems, and related big-data tools</li>
+<li>Cloud platforms such as AWS and Azure</li>
+<li>Databricks</li>
+<li>Responsible AI monitoring and governance</li>
+</ul>
+<p><strong>Other Important Skills</strong></p>
+<ul>
+<li>Ability to collaborate across data, software, engineering, and business teams</li>
+<li>Ability to communicate technical ideas verbally, visually, and in writing</li>
+<li>Experience leading complex technical projects</li>
+<li>Ability to build partnerships across an organization</li>
+<li>Ability to evaluate new machine-learning technologies</li>
+</ul>
+<p><strong>Education &amp; Experience</strong></p>
+<ul>
+<li>Significant experience developing and operating machine-learning systems and pipelines</li>
+<li>Experience leading platforms for deploying and monitoring models</li>
+<li>Degree in a quantitative, computational, or engineering field is preferred</li>
+<li>Healthcare or insurance experience is helpful</li>
+</ul>
+</div>
+</section>
+<section id="affirm" class="slide level2 job-post-slide nostretch">
+<h2>Affirm</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>What title would you give this position?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>ML Engineer II</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>What You Would Do</strong></p>
+<p>This role builds machine-learning and AI systems that automate customer-service operations such as disputes, returns, fraud, chargebacks, and refunds.</p>
+<p>You would:</p>
+<ul>
+<li>Develop AI systems that automate decisions involving disputes and chargebacks.</li>
+<li>Build models that automate refunds and other customer-service processes.</li>
+<li>Create pipelines that use large language models to extract structured information from documents and other unstructured data.</li>
+<li>Prototype new modeling approaches and run experiments to evaluate them.</li>
+<li>Move successful approaches from prototype into production systems.</li>
+<li>Measure and monitor models after deployment.</li>
+<li>Add appropriate controls for risk-sensitive automated decisions.</li>
+<li>Work across Engineering, Operations, Product, and machine-learning platform teams.</li>
+<li>Define requirements, evaluate technical tradeoffs, and communicate results to both technical and nontechnical audiences.</li>
+</ul>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Strong Python</li>
+<li>Production-quality software development</li>
+<li>Classification models for structured/tabular data</li>
+<li>Gradient-boosted decision trees such as LightGBM, XGBoost, or CatBoost</li>
+<li>Large-language-model APIs</li>
+<li>Prompt engineering</li>
+<li>Structured information extraction</li>
+<li>LangChain, LangGraph, or similar frameworks</li>
+<li>PDF, image, and text processing</li>
+<li>Training, experimentation, and model monitoring tools such as Kubeflow, Airflow, or MLflow</li>
+<li>AI-assisted software-development tools</li>
+<li>Working with large existing codebases</li>
+<li>Testing, debugging, and code review</li>
+</ul>
+<p><strong>Other Important Skills</strong></p>
+<ul>
+<li>Ability to take a business problem and turn it into a working software solution</li>
+<li>Ability to write clear, maintainable, and well-tested code</li>
+<li>Comfort navigating and debugging complex software systems</li>
+<li>Strong ownership of projects and personal learning</li>
+<li>Ability to work effectively with technical and nontechnical teams</li>
+</ul>
+<p><strong>Education &amp; Experience</strong></p>
+<ul>
+<li>2+ years of professional experience building machine-learning systems</li>
+<li>Bachelor’s degree in a related field or equivalent practical experience</li>
+</ul>
+</div>
+</section>
+<section id="slalom" class="slide level2 job-post-slide nostretch">
+<h2>Slalom</h2>
+<div class="job-meta">
+<div class="job-instruction">
+<p>What title would you give this position?</p>
+</div>
+<div class="job-answer fragment">
+<p>Actual title: <strong>AI/ML Engineer</strong></p>
+</div>
+</div>
+<div class="job-posting">
+<p><strong>What You Would Do</strong></p>
+<p>This is a consulting-oriented role focused on designing and delivering AI and machine-learning solutions for clients with real business problems.</p>
+<p>You would:</p>
+<ul>
+<li>Design, build, and deploy generative-AI and machine-learning systems.</li>
+<li>Develop applications using large language models, retrieval-augmented generation, agents, prompt engineering, tool calling, workflow automation, and model fine-tuning.</li>
+<li>Apply machine learning and deep learning to business problems.</li>
+<li>Help design and deliver solutions involving computer vision, natural-language processing, and recommendation systems.</li>
+<li>Evaluate AI systems using measures such as accuracy, groundedness, safety, latency, cost, and model drift.</li>
+<li>Move AI and machine-learning systems into production and address reliability and deployment challenges.</li>
+<li>Work directly with clients and stakeholders to understand problems and communicate possible solutions.</li>
+<li>Present technical approaches and results to audiences with different levels of technical expertise.</li>
+<li>Stay current with rapidly changing AI and machine-learning technologies.</li>
+<li>Contribute to internal learning, mentoring, and knowledge sharing.</li>
+</ul>
+<p><strong>Technical Skills</strong></p>
+<ul>
+<li>Python</li>
+<li>Machine learning and deep learning</li>
+<li>Generative AI and large language models</li>
+<li>Retrieval-augmented generation</li>
+<li>Embeddings and vector search</li>
+<li>AI agents</li>
+<li>Prompt engineering</li>
+<li>Fine-tuning and model adaptation</li>
+<li>AI evaluation and observability</li>
+<li>Production deployment of AI and machine-learning systems</li>
+<li>AWS, GCP, or Azure</li>
+<li>ML workflow tools</li>
+<li>Databricks and Snowflake are helpful</li>
+</ul>
+<p><strong>Other Important Skills</strong></p>
+<ul>
+<li>Strong consulting and client-facing communication</li>
+<li>Ability to explain complex technical ideas to diverse stakeholders</li>
+<li>Ability to connect technical capabilities to real business problems</li>
+<li>Curiosity about emerging technologies</li>
+<li>Ability to advise others about tradeoffs, best practices, and limitations</li>
+<li>Experience presenting and delivering solutions, not just building them</li>
+</ul>
+<p><strong>Education &amp; Experience</strong></p>
+<ul>
+<li>6+ years implementing machine-learning models or algorithms in production</li>
+<li>2 to 4 years of consulting or professional-services experience</li>
+<li>Experience with generative-AI systems and major cloud platforms</li>
+</ul>
+</div>
+</section>
+<section id="what-did-the-titles-actually-tell-us" class="slide level2">
+<h2>What did the titles actually tell us?</h2>
+<div class="reveal-list">
+<div class="fragment">
+<p><strong>Job titles contain information.</strong></p>
+</div>
+<div class="fragment">
+<p><strong>Responsibilities usually tell us more.</strong></p>
+</div>
+<div class="fragment">
+<p><strong>The boundaries between roles overlap.</strong></p>
+</div>
+<div class="fragment">
+<p><strong>Same title does not guarantee same work. Different title does not guarantee different work.</strong></p>
+</div>
+</div>
+</section>
+<section id="some-boundaries-are-especially-fuzzy" class="slide level2">
+<h2>Some boundaries are especially fuzzy</h2>
+<div class="boundary-grid">
+<div class="boundary-card">
+<p><strong>Data Analyst</strong></p>
+<p>↕</p>
+<p><strong>Analytics Engineer</strong></p>
+<p>↕</p>
+<p><strong>Data Engineer</strong></p>
+<div class="supporting">
+<p>Think about Stio, Workday, and UCCU.</p>
+</div>
+</div>
+<div class="boundary-card">
+<p><strong>Data Scientist</strong></p>
+<p>↕</p>
+<p><strong>ML Engineer</strong></p>
+<p>↕</p>
+<p><strong>MLOps Engineer</strong></p>
+<div class="supporting">
+<p>Think about Scribd, Affirm, and Intermountain.</p>
+</div>
+</div>
+</div>
+<div class="prompt fragment">
+<p>Where would you draw the boundary? What evidence would you use?</p>
+</div>
+</section>
+<section id="do-not-turn-postings-into-a-checklist" class="slide level2 question-slide">
+<h2>Do not turn postings into a checklist</h2>
+<div class="statement">
+<p>You are not supposed to be qualified for these jobs today.</p>
+</div>
+<div class="big-idea fragment">
+<p>The goal is to notice what keeps recurring, then build toward those foundations over time.</p>
+</div>
+</section>
+<section id="foundations-travel.-tools-change." class="slide level2">
+<h2>Foundations travel. Tools change.</h2>
+<div class="compare">
+<div>
+<p><strong>Foundations that travel</strong></p>
+<ul>
+<li>Programming</li>
+<li>Statistics and uncertainty</li>
+<li>Data reasoning</li>
+<li>Problem decomposition</li>
+<li>Communication</li>
+<li>Domain curiosity</li>
+<li>Learning how to learn</li>
+</ul>
+</div>
+<div>
+<p><strong>Tools that may change</strong></p>
+<ul>
+<li>Snowflake</li>
+<li>dbt</li>
+<li>Spark</li>
+<li>Databricks</li>
+<li>Kubernetes</li>
+<li>LangChain</li>
+<li>Whatever comes next</li>
+</ul>
+</div>
+</div>
+<div class="key-idea fragment">
+<p>A degree should help you build durable foundations, not just memorize today’s tool list.</p>
+</div>
+</section>
+<section id="job-postings-are-useful-but-incomplete" class="slide level2 section-card">
+<h2>Job postings are useful, but incomplete</h2>
+<div class="big-idea">
+<p>A posting tells you what an organization says it wants. It does not fully tell you what the work feels like.</p>
+</div>
+</section>
+<section id="what-do-we-still-not-know" class="slide level2">
+<h2>What do we still not know?</h2>
+<div class="two-column-list">
+<div>
+<ul>
+<li>What does a normal week look like?</li>
+<li>Which skills get used every day?</li>
+<li>Which requirements are flexible?</li>
+<li>What is surprisingly hard?</li>
+<li>What is surprisingly enjoyable?</li>
+</ul>
+</div>
+<div>
+<ul>
+<li>How did this person get started?</li>
+<li>What helped them most in college?</li>
+<li>What would they do differently?</li>
+<li>What adjacent roles should I know about?</li>
+<li>What skills are underrated?</li>
+</ul>
+</div>
+</div>
+<div class="statement fragment">
+<p>If the posting cannot answer those questions, someone doing the work often can.</p>
+</div>
+</section>
+<section id="informational-interviews" class="slide level2 section-card">
+<h2>Informational interviews</h2>
+<div class="big-idea">
+<p>An informational interview is a short conversation with someone doing work you want to understand.</p>
+</div>
+</section>
+<section id="the-goal" class="slide level2">
+<h2>The goal</h2>
+<div class="statement">
+<p>Learn from someone with lived experience in a role, field, company, or career path.</p>
+</div>
+<div class="key-idea fragment">
+<p>This is career research, not asking for a job.</p>
+</div>
+</section>
+<section id="who-should-you-talk-to" class="slide level2">
+<h2>Who should you talk to?</h2>
+<div class="check-box">
+<p>Look for someone who:</p>
+<ul>
+<li>Works in or near an area you are curious about</li>
+<li>Is perhaps 1 to 7 years into their career</li>
+<li>Has a path you can imagine yourself following</li>
+<li>Might remember the student-to-career transition</li>
+<li>Does not need to have the exact title you think you want</li>
+</ul>
+</div>
+<div class="prompt fragment">
+<p>A person doing interesting work with an unfamiliar title may be more useful than someone with the exact title you expected.</p>
+</div>
+</section>
+<section id="where-can-you-find-people" class="slide level2">
+<h2>Where can you find people?</h2>
+<div class="three-up">
+<div class="ds-card">
+<p><strong>Warm connections</strong></p>
+<p>Friends, family, professors, TAs, classmates, club leaders.</p>
+</div>
+<div class="ds-card">
+<p><strong>Shared communities</strong></p>
+<p>BYU alumni, student groups, local companies, professional events.</p>
+</div>
+<div class="ds-card">
+<p><strong>Thoughtful outreach</strong></p>
+<p>LinkedIn, company pages, conference speakers, people whose work you encounter online.</p>
+</div>
+</div>
+<div class="key-idea fragment">
+<p>Warm connection is easiest. Shared connection is next. Thoughtful cold outreach can still work.</p>
+</div>
+</section>
+<section id="which-message-is-easier-to-say-yes-to" class="slide level2">
+<h2>Which message is easier to say yes to?</h2>
+<div class="compare">
+<div class="bad-message">
+<p><strong>Message A</strong></p>
+<p>Hi, I am interested in data science. Can I pick your brain about your career?</p>
+</div>
+<div class="good-message">
+<p><strong>Message B</strong></p>
+<p>Hi Maya, I am a BYU student exploring careers in data science. I saw that you work in product analytics at Acme, and I am trying to better understand what that kind of work looks like. Would you be willing to talk for about 20 minutes sometime in the next two weeks? I would especially love to hear how you moved from school into your current role.</p>
+</div>
+</div>
+<div class="prompt fragment">
+<p>Why is Message B easier to answer?</p>
+</div>
+</section>
+<section id="a-simple-outreach-formula" class="slide level2">
+<h2>A simple outreach formula</h2>
+<div class="formula-row">
+<div class="formula-card">
+<p><strong>Who I am</strong></p>
+<p>I am a BYU student exploring…</p>
+</div>
+<div class="formula-card">
+<p><strong>Why you</strong></p>
+<p>I noticed your work at…</p>
+</div>
+<div class="formula-card">
+<p><strong>What I hope to learn</strong></p>
+<p>I am trying to understand…</p>
+</div>
+<div class="formula-card">
+<p><strong>Small request</strong></p>
+<p>Would you be willing to talk for 20 minutes?</p>
+</div>
+</div>
+</section>
+<section id="what-should-you-ask" class="slide level2">
+<h2>What should you ask?</h2>
+<div class="question-grid">
+<div class="question-card">
+<p><strong>Their work</strong></p>
+<ul>
+<li>What does a typical week look like?</li>
+<li>What do you spend more time on than people might expect?</li>
+</ul>
+</div>
+<div class="question-card">
+<p><strong>Their path</strong></p>
+<ul>
+<li>How did you get from college into this role?</li>
+<li>What helped you get your first opportunity?</li>
+</ul>
+</div>
+<div class="question-card">
+<p><strong>Their skills</strong></p>
+<ul>
+<li>What skills do you use most often?</li>
+<li>What skill is underrated in this line of work?</li>
+<li>How could a student demonstrate competence in that skill?</li>
+</ul>
+</div>
+<div class="question-card">
+<p><strong>Your exploration</strong></p>
+<ul>
+<li>What should I explore while I am still in college?</li>
+<li>What adjacent roles should I learn about?</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="how-informal-mentoring-often-begins" class="slide level2 takeaway-slide">
+<h2>How informal mentoring often begins</h2>
+<div class="big-idea">
+<p>When someone gives genuinely good advice, follow it.</p>
+</div>
+<div class="statement fragment">
+<p>Then tell them what happened.</p>
+</div>
+</section>
+<section id="listen-act-report-back" class="slide level2">
+<h2>Listen, act, report back</h2>
+<div class="three-up">
+<div class="ds-card">
+<p><strong>Listen</strong></p>
+<p>Take the conversation seriously. Write down specific advice.</p>
+</div>
+<div class="ds-card">
+<p><strong>Act</strong></p>
+<p>Try one thing they recommended: a course, project, tool, club, book, or conversation.</p>
+</div>
+<div class="ds-card">
+<p><strong>Report back</strong></p>
+<p>Thank them again and share what you did and what you learned.</p>
+</div>
+</div>
+<div class="key-idea fragment">
+<p>You demonstrate that you listened, acted, and that their advice had an impact. That is often how an informal mentoring relationship can begin.</p>
+</div>
+</section>
+<section id="a-few-etiquette-rules" class="slide level2">
+<h2>A few etiquette rules</h2>
+<div class="compare">
+<div>
+<p><strong>Do</strong></p>
+<ul>
+<li>Show up prepared</li>
+<li>Respect the agreed time</li>
+<li>Ask follow-up questions</li>
+<li>Listen more than you talk</li>
+<li>Send a thank-you</li>
+</ul>
+</div>
+<div>
+<p><strong>Avoid</strong></p>
+<ul>
+<li>Asking them to get you a job</li>
+<li>Sending a resume unless relevant or requested</li>
+<li>Monopolizing their time</li>
+<li>Treating the conversation as transactional</li>
+</ul>
+</div>
+</div>
+</section>
+<section id="before-you-leave-today" class="slide level2">
+<h2>Before you leave today</h2>
+<div class="check-box">
+<ol type="1">
+<li>Pick one area you want to investigate.</li>
+<li>Find three possible people to contact.</li>
+<li>Choose the person you would most like to contact first.</li>
+<li>Draft a message using the outreach formula.</li>
+<li>Have a neighbor read it and give feedback.</li>
+</ol>
+</div>
+<div class="key-idea fragment">
+<p>For the assignment, thoughtful outreach attempts matter. You should not be penalized if no one responds.</p>
+</div>
+</section>
+<section id="day-3-takeaway" class="slide level2 takeaway-slide">
+<h2>Day 3 takeaway</h2>
+<div class="big-idea">
+<p>Do not choose a career based only on a title. Investigate the work.</p>
+</div>
+<div class="statement fragment">
+<p>Job postings are one source of evidence. People doing the work are another.</p>
+</div>
+
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+<p>DS 115 - Exploring Data Science</p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="../site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="../site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="../site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="../site_libs/revealjs/plugin/reveal-chalkboard/plugin.js"></script>
+  <script src="../site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="../site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="../site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="../site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="../site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': false,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleChalkboard(event)\">\u003ckbd>b\u003c/kbd> Toggle Chalkboard\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"6\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleNotesCanvas(event)\">\u003ckbd>c\u003c/kbd> Toggle Notes Canvas\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"7\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.downloadDrawings(event)\">\u003ckbd>d\u003c/kbd> Download Drawings\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"8\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
+'chalkboard': {"buttons":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'fade',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1600,
+
+        height: 900,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 6.0e-2,
+
+        // Bounds for smallest/largest possible scale to apply to content
+        minScale: 0.2,
+
+        maxScale: 2,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, RevealChalkboard, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copied!");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copied!");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+              if (!link.classList.contains('no-external-icon')) {
+              }
+            }
+          }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>

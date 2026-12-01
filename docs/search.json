@@ -1,0 +1,289 @@
+[
+  {
+    "objectID": "slides/day3.html#day-3-data-science-in-the-workplace",
+    "href": "slides/day3.html#day-3-data-science-in-the-workplace",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Day 3: Data Science in the Workplace",
+    "text": "Day 3: Data Science in the Workplace\nWhat do employers mean by “data science,” and how can I learn from people doing it?\nDS 115: Exploring Data Science"
+  },
+  {
+    "objectID": "slides/day3.html#todays-investigation",
+    "href": "slides/day3.html#todays-investigation",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Today’s investigation",
+    "text": "Today’s investigation\n\nData science is broad. Today we test that claim using real job postings."
+  },
+  {
+    "objectID": "slides/day3.html#what-we-will-do-today",
+    "href": "slides/day3.html#what-we-will-do-today",
+    "title": "DS 115: Exploring Data Science",
+    "section": "What we will do today",
+    "text": "What we will do today\n\n\n1. Read job postings\nLook past the title and examine the actual work.\n\n\n2. Compare roles\nNotice where titles help and where they mislead.\n\n\n3. Learn from people\nUse informational interviews as career research.\n\n\n\nA job title is a clue. The responsibilities are stronger evidence."
+  },
+  {
+    "objectID": "slides/day3.html#common-titles-rough-tendencies",
+    "href": "slides/day3.html#common-titles-rough-tendencies",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Common titles, rough tendencies",
+    "text": "Common titles, rough tendencies\n\n\nData Analyst\nUnderstand data, build reports, answer business questions, communicate findings.\n\n\nData Scientist\nModeling, statistics, prediction, experimentation, and decision support.\n\n\nData Engineer\nBuild reliable pipelines, warehouses, infrastructure, and trusted data systems.\n\n\nAnalytics Engineer\nTransform raw data into governed, reusable, analysis-ready data models.\n\n\nML Engineer\nBuild machine-learning systems and put models into products.\n\n\nMLOps Engineer\nDeploy, monitor, retrain, govern, and maintain machine-learning systems.\n\n\nStatistician / Biostatistician\nStudy design, inference, uncertainty, and statistical methodology.\n\n\nAI/ML Engineer\nBuild AI and ML applications, often using LLMs, cloud tools, and production systems."
+  },
+  {
+    "objectID": "slides/day3.html#a-warning-before-we-start",
+    "href": "slides/day3.html#a-warning-before-we-start",
+    "title": "DS 115: Exploring Data Science",
+    "section": "A warning before we start",
+    "text": "A warning before we start\n\nThese are tendencies, not definitions.\n\n\nWhich two titles do you think will be hardest to distinguish from a job posting alone?"
+  },
+  {
+    "objectID": "slides/day3.html#how-to-read-each-posting",
+    "href": "slides/day3.html#how-to-read-each-posting",
+    "title": "DS 115: Exploring Data Science",
+    "section": "How to read each posting",
+    "text": "How to read each posting\n\n\n1. Work\nWhat would this person spend time doing?\n\n\n2. Skills\nWhat tools, methods, and habits show up?\n\n\n3. Center of gravity\nIs this mostly analysis, modeling, infrastructure, deployment, research, consulting, or communication?\n\n\n4. Guess\nWhat title would you give this role if the employer hid it?"
+  },
+  {
+    "objectID": "slides/day3.html#same-title-different-jobs",
+    "href": "slides/day3.html#same-title-different-jobs",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Same title, different jobs",
+    "text": "Same title, different jobs\n\nEmployers can use the same title for jobs with very different centers of gravity."
+  },
+  {
+    "objectID": "slides/day3.html#america-first-credit-union",
+    "href": "slides/day3.html#america-first-credit-union",
+    "title": "DS 115: Exploring Data Science",
+    "section": "America First Credit Union",
+    "text": "America First Credit Union\n\n\nRead the posting. What kind of work seems most central?\n\n\nActual title: Data Scientist\n\n\n\nWhat You Would Do\nThis position supports operational areas of the organization by using internal and external data to generate business insights, better understand member needs, and improve tactical and strategic decision-making.\nYou would:\n\nCollaborate with business teams to extract analytical, behavioral, and predictive insights from data.\nApply statistical, programming, and analytical methods to business questions.\nDesign, develop, and maintain analytical and machine-learning models that will be put into operation.\nWork across the full analytical lifecycle, including piloting models, A/B testing, data design, model deployment, and monitoring.\nExplore internal and external data sources to identify useful patterns that were previously unknown to the business.\nDevelop models for problems such as customer churn, future value, and recommendation systems.\nBuild reporting tools around analytical models to measure their outcomes and business impact.\nRun simulations, analyze trends, identify potential concerns, and perform statistical and financial analyses.\nExplain analytical models and results to business users through presentations and training.\n\nTechnical Skills\n\nPython and R\nSQL\nLinux\nRelational databases, dimensional modeling, and data warehouses\nMachine-learning methods such as linear regression, random forests, and support vector machines\nData mining and statistical analysis\nDashboard design and reporting\nModel deployment and operationalization\n\nOther Important Skills\n\nStrong presentation and communication skills\nAbility to explain technical models to nontechnical users\nAbility to understand business needs and translate them into analytical solutions\nFinancial-services knowledge is helpful\n\nEducation & Experience\n\n3+ years developing and implementing analytical solutions\nMaster’s degree in a related field, or bachelor’s degree with equivalent experience"
+  },
+  {
+    "objectID": "slides/day3.html#waystar",
+    "href": "slides/day3.html#waystar",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Waystar",
+    "text": "Waystar\n\n\nSame title or different title? What clues shape your guess?\n\n\nActual title: Data Scientist\n\n\n\nWhat You Would Do\nThis role focuses on solving technical and data-driven problems in healthcare using computer science, mathematics, predictive modeling, statistics, and machine learning.\nYou would:\n\nWork with Product Management, Application Engineering, R&D, Account Management, and operational teams.\nDesign and experiment with machine-learning and analytical systems for healthcare applications.\nUse large and diverse datasets to generate actionable insights and improve products and client services.\nTranslate real-world healthcare problems into mathematical and computational frameworks.\nExplore data and develop hypotheses based on business and product goals.\nDevelop, test, and validate predictive models and machine-learning algorithms.\nScale analytical approaches to large datasets.\nEvaluate model performance using holdout sets, cross-validation, and related methods.\nWork with engineering teams to gather and process data and incorporate analytical features into products.\nCommunicate findings to product, service, and business managers.\nProduce quantitative evidence to guide feature planning.\n\nTechnical Skills\n\nPython and/or R\nSQL and relational databases\nAt least one general-purpose programming language such as C# or Java\nClassification, regression, clustering, dimension reduction, and multivariate methods\nMachine-learning model evaluation\nWorking with large datasets\nUnderstanding how algorithms scale computationally\n\nOther Important Skills\n\nStrong analytical and problem-solving ability\nStrong written and verbal communication\nPresentation skills\nComfort working in ambiguous, rapidly changing areas\nHealthcare or medical-informatics knowledge is helpful\n\nEducation\n\nMaster’s degree or higher in computer science, statistics, mathematics, or a related field preferred"
+  },
+  {
+    "objectID": "slides/day3.html#scribd",
+    "href": "slides/day3.html#scribd",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Scribd",
+    "text": "Scribd\n\n\nSame title or different title? What seems different from the previous two?\n\n\nActual title: Data Scientist II\n\n\n\nAbout the Team\nThis role is part of an applied research team that uses machine learning, natural language processing, and generative AI to build products used at large scale.\nThe team’s work includes:\n\nContent enrichment\nRecommendation systems\nSearch\nTranslation\nRepresentation learning\nText, image, and audio applications\n\nThe systems operate across hundreds of millions of documents, millions of users, and billions of user interactions.\nWhat You Would Do\nYou would help design, build, and deploy machine-learning and AI systems.\nYou would:\n\nDevelop content-classification solutions using methods ranging from traditional natural-language processing to large language models and generative AI.\nInvestigate approaches to challenging problems at large scale.\nBuild and deploy machine-learning models into production systems.\nWork with machine-learning engineers, data specialists, and product teams.\nChoose approaches ranging from classical machine-learning models to neural networks and third-party language-model APIs.\nProcess very large datasets using Python, SQL, Spark, and related tools.\nBuild machine-learning pipelines and work with distributed data-processing systems.\nCommunicate project approaches and results to stakeholders.\nWrite clear technical documentation.\n\nTechnical Skills\n\nPython\nSQL or PySpark\nScikit-learn and NumPy\nPyTorch and neural networks\nApache Spark, Databricks, or similar tools\nMachine-learning pipelines\nProduction deployment of machine-learning models\nNatural-language processing, search, information retrieval, deep learning, and generative models\n\nEducation & Experience\n\n3+ years developing machine-learning models, working with large-scale systems, and deploying models to production\nBachelor’s or master’s degree in a quantitatively focused discipline"
+  },
+  {
+    "objectID": "slides/day3.html#same-title.-different-centers.",
+    "href": "slides/day3.html#same-title.-different-centers.",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Same title. Different centers.",
+    "text": "Same title. Different centers.\n\nAll three were Data Scientist roles.\n\n\nThe title gave us a clue, but the responsibilities told us much more."
+  },
+  {
+    "objectID": "slides/day3.html#three-jobs-one-title",
+    "href": "slides/day3.html#three-jobs-one-title",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Three jobs, one title",
+    "text": "Three jobs, one title\n\n\n\n\n\n\n\n\nPosting\nCenter of gravity\nWhat stands out?\n\n\n\n\nAmerica First\nBusiness value + modeling\nModels, reporting, member needs, communication\n\n\nWaystar\nHealthcare + predictive modeling\nHealthcare problems, experiments, algorithms, product teams\n\n\nScribd\nAI/ML + applied research\nNLP, LLMs, large-scale systems, production ML\n\n\n\n\nWhat actually makes all three of these data science jobs?"
+  },
+  {
+    "objectID": "slides/day3.html#what-they-still-have-in-common",
+    "href": "slides/day3.html#what-they-still-have-in-common",
+    "title": "DS 115: Exploring Data Science",
+    "section": "What they still have in common",
+    "text": "What they still have in common\n\n\nData\nThey all turn messy information into usable evidence.\n\n\nComputation\nThey all require programming and technical fluency.\n\n\nQuantitative reasoning\nThey all use models, statistics, or evaluation.\n\n\nCommunication\nThey all need results to affect decisions or products.\n\n\n\nSame title does not mean same day-to-day work."
+  },
+  {
+    "objectID": "slides/day3.html#guess-the-job",
+    "href": "slides/day3.html#guess-the-job",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Guess the job",
+    "text": "Guess the job\n\nNow hide the title. Read the work. What would you call this job?"
+  },
+  {
+    "objectID": "slides/day3.html#stio",
+    "href": "slides/day3.html#stio",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Stio",
+    "text": "Stio\n\n\nWhat title would you give this position?\n\n\nActual title: Data Analyst\n\n\n\nWhat You Would Do\nThis role works across data infrastructure, analysis, business intelligence, and direct partnership with teams such as Finance, Merchandising, Marketing, Operations, Inventory Planning, and B2B.\nYou would:\n\nWork directly with business teams to turn ambiguous questions into analyses, dashboards, and data products.\nOwn projects from defining the problem through building, validating, and communicating results.\nBuild and maintain data models that transform raw source-system data into trustworthy datasets.\nDevelop dashboards and reports used for day-to-day decision-making.\nDefine business metrics and help resolve disagreements about what particular measures mean.\nInvestigate messy or ambiguous data problems by talking with system owners, examining edge cases, and reconciling conflicting definitions.\nHelp build and maintain the organization’s data infrastructure.\nReview AI-generated SQL, Python, and modeling code and identify outputs that are technically valid but conceptually wrong.\nCreate useful documentation and improve data governance.\nFavor useful, actionable analysis over unnecessary technical complexity.\n\nTechnical Skills\n\nAdvanced SQL\ndbt\nCloud data warehouses such as Snowflake, BigQuery, Databricks, Redshift, or Microsoft Fabric\nGit and GitHub\nBI tools such as Power BI, Tableau, or Looker\nData modeling, testing, and documentation\nPython and/or R are helpful\nFamiliarity with AI-assisted coding tools is valuable\n\nOther Important Skills\n\nAbility to translate ambiguous business questions into concrete analytical problems\nStrong judgment about whether data and metrics represent what they claim to represent\nAbility to communicate findings verbally, visually, and in writing\nAbility to build trusting relationships with nontechnical stakeholders\nComfort working on a small team and owning work end-to-end\n\nExperience\n\n3+ years of professional experience in analytics or a related role\nRetail, apparel, e-commerce, or similar industry experience is helpful"
+  },
+  {
+    "objectID": "slides/day3.html#uccu",
+    "href": "slides/day3.html#uccu",
+    "title": "DS 115: Exploring Data Science",
+    "section": "UCCU",
+    "text": "UCCU\n\n\nWhat title would you give this position?\n\n\nActual title: Data Engineer\n\n\n\nWhat You Would Do\nThis role owns the design, development, and optimization of the data infrastructure that supports analytics, reporting, and machine-learning work across the credit union.\nYou would:\n\nBuild and maintain ETL/ELT pipelines that combine data from banking systems, lending platforms, digital channels, and outside vendors.\nDesign and manage data warehouses and data lakes.\nDesign schemas and optimize data storage and query performance.\nCreate automated data-quality checks, validation rules, and alerts for pipeline problems.\nDevelop scalable data models that support analytics and reporting.\nWork with analysts, compliance teams, and business stakeholders to define data requirements and deliver trusted datasets.\nOrchestrate and schedule recurring data workflows.\nBuild and maintain cloud-based data infrastructure.\nImplement data-security controls, encryption, access management, and audit logging.\nEnsure data systems satisfy financial-industry privacy and regulatory requirements.\nIntroduce software-engineering practices such as version control, automated testing, documentation, and CI/CD into data workflows.\nSupport data migrations during system upgrades, platform changes, or organizational transitions.\nProvide technical guidance and code reviews to less experienced team members.\n\nTechnical Skills\n\nAdvanced SQL\nPython\nETL/ELT development\ndbt, Matillion, or similar tools\nSnowflake\nAWS, Azure, GCP, or similar cloud platforms\nRelational and columnar databases\nData warehouses and data lakes\nDimensional data modeling and schema design\nData-quality monitoring and observability\nVersion control and CI/CD\nData lineage and documentation\nSecurity, access controls, and audit logging\n\nOther Important Skills\n\nAbility to design reliable and scalable systems\nStrong attention to data quality and trustworthiness\nAbility to work with technical and nontechnical stakeholders\nUnderstanding of privacy, security, and regulatory requirements\nAbility to translate business needs into technical data infrastructure\n\nEducation & Experience\n\nBachelor’s degree in a related technical field, or equivalent professional experience\n3 to 5 years of experience building data infrastructure or working in a closely related area\nExperience in banking, credit unions, fintech, or another regulated industry is helpful"
+  },
+  {
+    "objectID": "slides/day3.html#workday",
+    "href": "slides/day3.html#workday",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Workday",
+    "text": "Workday\n\n\nWhat title would you give this position?\n\n\nActual title: Analytics Engineer\n\n\n\nWhat You Would Do\nThis role builds and owns the data foundation used by teams responsible for partner sales, services, and innovation. The goal is to turn data from many systems into a consistent, trustworthy model that can support analytics and decision-making across the organization.\nYou would:\n\nDesign and maintain dimensional data models in Snowflake.\nCombine information from CRM systems, partner platforms, marketplaces, certification systems, services platforms, and internal systems.\nBuild and optimize ELT pipelines.\nCreate a shared data model that allows different business teams to answer questions using consistent definitions.\nBuild and govern semantic models and datasets used for reporting and analysis.\nDefine metrics and ensure that important business measures are calculated consistently.\nTranslate business rules into version-controlled and testable transformation code.\nEstablish standards for naming, documentation, data lineage, ownership, access, and quality.\nBuild data-quality monitoring and alerting.\nDevelop reconciliation and validation tools for operating reviews, audits, and reporting.\nImprove warehouse performance through query tuning, clustering, incremental models, and workload management.\nTurn ambiguous requests into durable data models rather than one-time manual analyses.\nMentor other team members in SQL, modeling, and code-review practices.\n\nThe majority of the work is spent in SQL, the data warehouse, and the semantic layer rather than building presentations or conducting one-off analyses.\nTechnical Skills\n\nAdvanced SQL\nSnowflake\nDimensional data modeling\nStar and snowflake schemas\nFact and dimension design\nSlowly changing dimensions\nELT development\ndbt or similar transformation frameworks\nSemantic data models\nBI tools such as Sigma\nPython for pipelines, APIs, automation, and validation\nData governance, lineage, and quality monitoring\nQuery optimization and warehouse performance\nVersion-controlled transformation code\n\nOther Important Skills\n\nAbility to translate ambiguous business requirements into reusable data structures\nStrong judgment about how metrics and business concepts should be defined\nAbility to serve multiple stakeholder groups that may use the same terms differently\nStrong written communication and documentation\n\nEducation & Experience\n\n5+ years of experience in analytics, revenue operations, data infrastructure, or related work\n5+ years of advanced SQL experience\n3+ years building data models in a cloud data warehouse\nBachelor’s degree in a quantitative, technical, or business field, or equivalent practical experience"
+  },
+  {
+    "objectID": "slides/day3.html#intermountain-health",
+    "href": "slides/day3.html#intermountain-health",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Intermountain Health",
+    "text": "Intermountain Health\n\n\nWhat title would you give this position?\n\n\nActual title: MLOps Engineer\n\n\n\nWhat You Would Do\nThis role focuses on taking machine-learning and artificial-intelligence models and making them reliable, scalable, and usable in real healthcare operations.\nYou would:\n\nWork closely with quantitative specialists, data engineers, software engineers, and application developers.\nBuild systems and platforms that allow machine-learning models to move from development into production.\nDevelop frameworks for model governance, testing, automation, and continuous integration and delivery.\nBuild and maintain tools such as model registries, feature stores, and model-monitoring systems.\nAutomate model retraining, maintenance, deployment, and monitoring.\nOptimize models and systems for reliability, scalability, and performance.\nDevelop machine-learning systems and pipelines that integrate predictive applications into healthcare operations.\nHelp ensure deployed models follow Responsible AI practices.\nLead complex projects from initial idea through integration into operational workflows.\nPartner with technical and business stakeholders to determine how machine-learning systems should be designed and implemented.\n\nTechnical Skills\n\nPython, R, Java, Scala, or similar programming languages\nLinux and Bash scripting\nCI/CD and DevOps practices\nDocker\nKubernetes\nGit\nAPIs, functions, libraries, and software packages\nModel registries, feature stores, and model monitoring\nSQL and manipulation of large or complex datasets\nSpark, Hadoop, Hive, NoSQL systems, and related big-data tools\nCloud platforms such as AWS and Azure\nDatabricks\nResponsible AI monitoring and governance\n\nOther Important Skills\n\nAbility to collaborate across data, software, engineering, and business teams\nAbility to communicate technical ideas verbally, visually, and in writing\nExperience leading complex technical projects\nAbility to build partnerships across an organization\nAbility to evaluate new machine-learning technologies\n\nEducation & Experience\n\nSignificant experience developing and operating machine-learning systems and pipelines\nExperience leading platforms for deploying and monitoring models\nDegree in a quantitative, computational, or engineering field is preferred\nHealthcare or insurance experience is helpful"
+  },
+  {
+    "objectID": "slides/day3.html#affirm",
+    "href": "slides/day3.html#affirm",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Affirm",
+    "text": "Affirm\n\n\nWhat title would you give this position?\n\n\nActual title: ML Engineer II\n\n\n\nWhat You Would Do\nThis role builds machine-learning and AI systems that automate customer-service operations such as disputes, returns, fraud, chargebacks, and refunds.\nYou would:\n\nDevelop AI systems that automate decisions involving disputes and chargebacks.\nBuild models that automate refunds and other customer-service processes.\nCreate pipelines that use large language models to extract structured information from documents and other unstructured data.\nPrototype new modeling approaches and run experiments to evaluate them.\nMove successful approaches from prototype into production systems.\nMeasure and monitor models after deployment.\nAdd appropriate controls for risk-sensitive automated decisions.\nWork across Engineering, Operations, Product, and machine-learning platform teams.\nDefine requirements, evaluate technical tradeoffs, and communicate results to both technical and nontechnical audiences.\n\nTechnical Skills\n\nStrong Python\nProduction-quality software development\nClassification models for structured/tabular data\nGradient-boosted decision trees such as LightGBM, XGBoost, or CatBoost\nLarge-language-model APIs\nPrompt engineering\nStructured information extraction\nLangChain, LangGraph, or similar frameworks\nPDF, image, and text processing\nTraining, experimentation, and model monitoring tools such as Kubeflow, Airflow, or MLflow\nAI-assisted software-development tools\nWorking with large existing codebases\nTesting, debugging, and code review\n\nOther Important Skills\n\nAbility to take a business problem and turn it into a working software solution\nAbility to write clear, maintainable, and well-tested code\nComfort navigating and debugging complex software systems\nStrong ownership of projects and personal learning\nAbility to work effectively with technical and nontechnical teams\n\nEducation & Experience\n\n2+ years of professional experience building machine-learning systems\nBachelor’s degree in a related field or equivalent practical experience"
+  },
+  {
+    "objectID": "slides/day3.html#slalom",
+    "href": "slides/day3.html#slalom",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Slalom",
+    "text": "Slalom\n\n\nWhat title would you give this position?\n\n\nActual title: AI/ML Engineer\n\n\n\nWhat You Would Do\nThis is a consulting-oriented role focused on designing and delivering AI and machine-learning solutions for clients with real business problems.\nYou would:\n\nDesign, build, and deploy generative-AI and machine-learning systems.\nDevelop applications using large language models, retrieval-augmented generation, agents, prompt engineering, tool calling, workflow automation, and model fine-tuning.\nApply machine learning and deep learning to business problems.\nHelp design and deliver solutions involving computer vision, natural-language processing, and recommendation systems.\nEvaluate AI systems using measures such as accuracy, groundedness, safety, latency, cost, and model drift.\nMove AI and machine-learning systems into production and address reliability and deployment challenges.\nWork directly with clients and stakeholders to understand problems and communicate possible solutions.\nPresent technical approaches and results to audiences with different levels of technical expertise.\nStay current with rapidly changing AI and machine-learning technologies.\nContribute to internal learning, mentoring, and knowledge sharing.\n\nTechnical Skills\n\nPython\nMachine learning and deep learning\nGenerative AI and large language models\nRetrieval-augmented generation\nEmbeddings and vector search\nAI agents\nPrompt engineering\nFine-tuning and model adaptation\nAI evaluation and observability\nProduction deployment of AI and machine-learning systems\nAWS, GCP, or Azure\nML workflow tools\nDatabricks and Snowflake are helpful\n\nOther Important Skills\n\nStrong consulting and client-facing communication\nAbility to explain complex technical ideas to diverse stakeholders\nAbility to connect technical capabilities to real business problems\nCuriosity about emerging technologies\nAbility to advise others about tradeoffs, best practices, and limitations\nExperience presenting and delivering solutions, not just building them\n\nEducation & Experience\n\n6+ years implementing machine-learning models or algorithms in production\n2 to 4 years of consulting or professional-services experience\nExperience with generative-AI systems and major cloud platforms"
+  },
+  {
+    "objectID": "slides/day3.html#what-did-the-titles-actually-tell-us",
+    "href": "slides/day3.html#what-did-the-titles-actually-tell-us",
+    "title": "DS 115: Exploring Data Science",
+    "section": "What did the titles actually tell us?",
+    "text": "What did the titles actually tell us?\n\n\nJob titles contain information.\n\n\nResponsibilities usually tell us more.\n\n\nThe boundaries between roles overlap.\n\n\nSame title does not guarantee same work. Different title does not guarantee different work."
+  },
+  {
+    "objectID": "slides/day3.html#some-boundaries-are-especially-fuzzy",
+    "href": "slides/day3.html#some-boundaries-are-especially-fuzzy",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Some boundaries are especially fuzzy",
+    "text": "Some boundaries are especially fuzzy\n\n\nData Analyst\n↕\nAnalytics Engineer\n↕\nData Engineer\n\nThink about Stio, Workday, and UCCU.\n\n\n\nData Scientist\n↕\nML Engineer\n↕\nMLOps Engineer\n\nThink about Scribd, Affirm, and Intermountain.\n\n\n\n\nWhere would you draw the boundary? What evidence would you use?"
+  },
+  {
+    "objectID": "slides/day3.html#do-not-turn-postings-into-a-checklist",
+    "href": "slides/day3.html#do-not-turn-postings-into-a-checklist",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Do not turn postings into a checklist",
+    "text": "Do not turn postings into a checklist\n\nYou are not supposed to be qualified for these jobs today.\n\n\nThe goal is to notice what keeps recurring, then build toward those foundations over time."
+  },
+  {
+    "objectID": "slides/day3.html#foundations-travel.-tools-change.",
+    "href": "slides/day3.html#foundations-travel.-tools-change.",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Foundations travel. Tools change.",
+    "text": "Foundations travel. Tools change.\n\n\nFoundations that travel\n\nProgramming\nStatistics and uncertainty\nData reasoning\nProblem decomposition\nCommunication\nDomain curiosity\nLearning how to learn\n\n\n\nTools that may change\n\nSnowflake\ndbt\nSpark\nDatabricks\nKubernetes\nLangChain\nWhatever comes next\n\n\n\n\nA degree should help you build durable foundations, not just memorize today’s tool list."
+  },
+  {
+    "objectID": "slides/day3.html#job-postings-are-useful-but-incomplete",
+    "href": "slides/day3.html#job-postings-are-useful-but-incomplete",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Job postings are useful, but incomplete",
+    "text": "Job postings are useful, but incomplete\n\nA posting tells you what an organization says it wants. It does not fully tell you what the work feels like."
+  },
+  {
+    "objectID": "slides/day3.html#what-do-we-still-not-know",
+    "href": "slides/day3.html#what-do-we-still-not-know",
+    "title": "DS 115: Exploring Data Science",
+    "section": "What do we still not know?",
+    "text": "What do we still not know?\n\n\n\nWhat does a normal week look like?\nWhich skills get used every day?\nWhich requirements are flexible?\nWhat is surprisingly hard?\nWhat is surprisingly enjoyable?\n\n\n\n\nHow did this person get started?\nWhat helped them most in college?\nWhat would they do differently?\nWhat adjacent roles should I know about?\nWhat skills are underrated?\n\n\n\n\nIf the posting cannot answer those questions, someone doing the work often can."
+  },
+  {
+    "objectID": "slides/day3.html#informational-interviews",
+    "href": "slides/day3.html#informational-interviews",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Informational interviews",
+    "text": "Informational interviews\n\nAn informational interview is a short conversation with someone doing work you want to understand."
+  },
+  {
+    "objectID": "slides/day3.html#the-goal",
+    "href": "slides/day3.html#the-goal",
+    "title": "DS 115: Exploring Data Science",
+    "section": "The goal",
+    "text": "The goal\n\nLearn from someone with lived experience in a role, field, company, or career path.\n\n\nThis is career research, not asking for a job."
+  },
+  {
+    "objectID": "slides/day3.html#who-should-you-talk-to",
+    "href": "slides/day3.html#who-should-you-talk-to",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Who should you talk to?",
+    "text": "Who should you talk to?\n\nLook for someone who:\n\nWorks in or near an area you are curious about\nIs perhaps 1 to 7 years into their career\nHas a path you can imagine yourself following\nMight remember the student-to-career transition\nDoes not need to have the exact title you think you want\n\n\n\nA person doing interesting work with an unfamiliar title may be more useful than someone with the exact title you expected."
+  },
+  {
+    "objectID": "slides/day3.html#where-can-you-find-people",
+    "href": "slides/day3.html#where-can-you-find-people",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Where can you find people?",
+    "text": "Where can you find people?\n\n\nWarm connections\nFriends, family, professors, TAs, classmates, club leaders.\n\n\nShared communities\nBYU alumni, student groups, local companies, professional events.\n\n\nThoughtful outreach\nLinkedIn, company pages, conference speakers, people whose work you encounter online.\n\n\n\nWarm connection is easiest. Shared connection is next. Thoughtful cold outreach can still work."
+  },
+  {
+    "objectID": "slides/day3.html#which-message-is-easier-to-say-yes-to",
+    "href": "slides/day3.html#which-message-is-easier-to-say-yes-to",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Which message is easier to say yes to?",
+    "text": "Which message is easier to say yes to?\n\n\nMessage A\nHi, I am interested in data science. Can I pick your brain about your career?\n\n\nMessage B\nHi Maya, I am a BYU student exploring careers in data science. I saw that you work in product analytics at Acme, and I am trying to better understand what that kind of work looks like. Would you be willing to talk for about 20 minutes sometime in the next two weeks? I would especially love to hear how you moved from school into your current role.\n\n\n\nWhy is Message B easier to answer?"
+  },
+  {
+    "objectID": "slides/day3.html#a-simple-outreach-formula",
+    "href": "slides/day3.html#a-simple-outreach-formula",
+    "title": "DS 115: Exploring Data Science",
+    "section": "A simple outreach formula",
+    "text": "A simple outreach formula\n\n\nWho I am\nI am a BYU student exploring…\n\n\nWhy you\nI noticed your work at…\n\n\nWhat I hope to learn\nI am trying to understand…\n\n\nSmall request\nWould you be willing to talk for 20 minutes?"
+  },
+  {
+    "objectID": "slides/day3.html#what-should-you-ask",
+    "href": "slides/day3.html#what-should-you-ask",
+    "title": "DS 115: Exploring Data Science",
+    "section": "What should you ask?",
+    "text": "What should you ask?\n\n\nTheir work\n\nWhat does a typical week look like?\nWhat do you spend more time on than people might expect?\n\n\n\nTheir path\n\nHow did you get from college into this role?\nWhat helped you get your first opportunity?\n\n\n\nTheir skills\n\nWhat skills do you use most often?\nWhat skill is underrated in this line of work?\nHow could a student demonstrate competence in that skill?\n\n\n\nYour exploration\n\nWhat should I explore while I am still in college?\nWhat adjacent roles should I learn about?"
+  },
+  {
+    "objectID": "slides/day3.html#how-informal-mentoring-often-begins",
+    "href": "slides/day3.html#how-informal-mentoring-often-begins",
+    "title": "DS 115: Exploring Data Science",
+    "section": "How informal mentoring often begins",
+    "text": "How informal mentoring often begins\n\nWhen someone gives genuinely good advice, follow it.\n\n\nThen tell them what happened."
+  },
+  {
+    "objectID": "slides/day3.html#listen-act-report-back",
+    "href": "slides/day3.html#listen-act-report-back",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Listen, act, report back",
+    "text": "Listen, act, report back\n\n\nListen\nTake the conversation seriously. Write down specific advice.\n\n\nAct\nTry one thing they recommended: a course, project, tool, club, book, or conversation.\n\n\nReport back\nThank them again and share what you did and what you learned.\n\n\n\nYou demonstrate that you listened, acted, and that their advice had an impact. That is often how an informal mentoring relationship can begin."
+  },
+  {
+    "objectID": "slides/day3.html#a-few-etiquette-rules",
+    "href": "slides/day3.html#a-few-etiquette-rules",
+    "title": "DS 115: Exploring Data Science",
+    "section": "A few etiquette rules",
+    "text": "A few etiquette rules\n\n\nDo\n\nShow up prepared\nRespect the agreed time\nAsk follow-up questions\nListen more than you talk\nSend a thank-you\n\n\n\nAvoid\n\nAsking them to get you a job\nSending a resume unless relevant or requested\nMonopolizing their time\nTreating the conversation as transactional"
+  },
+  {
+    "objectID": "slides/day3.html#before-you-leave-today",
+    "href": "slides/day3.html#before-you-leave-today",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Before you leave today",
+    "text": "Before you leave today\n\n\nPick one area you want to investigate.\nFind three possible people to contact.\nChoose the person you would most like to contact first.\nDraft a message using the outreach formula.\nHave a neighbor read it and give feedback.\n\n\n\nFor the assignment, thoughtful outreach attempts matter. You should not be penalized if no one responds."
+  },
+  {
+    "objectID": "slides/day3.html#day-3-takeaway",
+    "href": "slides/day3.html#day-3-takeaway",
+    "title": "DS 115: Exploring Data Science",
+    "section": "Day 3 takeaway",
+    "text": "Day 3 takeaway\n\nDo not choose a career based only on a title. Investigate the work.\n\n\nJob postings are one source of evidence. People doing the work are another."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Lecture 3: Data Science in the Workplace",
+    "section": "",
+    "text": "What employers mean by “data science,” examined through real job postings, and how to learn from people doing the work.\nOpen the lecture slides →"
+  },
+  {
+    "objectID": "index.html#about-this-lecture",
+    "href": "index.html#about-this-lecture",
+    "title": "Lecture 3: Data Science in the Workplace",
+    "section": "",
+    "text": "What employers mean by “data science,” examined through real job postings, and how to learn from people doing the work.\nOpen the lecture slides →"
+  },
+  {
+    "objectID": "index.html#in-the-course",
+    "href": "index.html#in-the-course",
+    "title": "Lecture 3: Data Science in the Workplace",
+    "section": "In the course",
+    "text": "In the course\nDS 115: Exploring Data Science is a six-lecture course. This is Lecture 3 of 6.\n\nDS 115 course home\nPrevious: Lecture 2 — From Observations to Answers\nNext: Lecture 4 — Academic Pathways"
+  }
+]
